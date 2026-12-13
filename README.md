@@ -5,4 +5,4 @@
   <a href="./README.ru.md" style="color: #F5F752; margin: 0 10px;">RU</a>
 </div>
 
-And what difference does it make? It’s all the same to you anyway! And if it’s not all the same, then you’ll just lie!
+And what difference does it make? It makes no difference to you anyway! And if it _does_ make a difference, you’ll just lie about it!
